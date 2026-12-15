@@ -359,12 +359,22 @@ A comprehensive portfolio research report will accompany this repository, docume
 
 ## 🎬 Watch the Full Project Presentation
 
-The complete graduate research presentation discusses the current healthcare environment, value-based reimbursement, clinical data interoperability, proposed AI methodologies, clinical use cases, and potential operational and financial impact.
+Explore our complete graduate research presentation covering healthcare analytics, value-based reimbursement, clinical data interoperability, AI-driven predictive modeling, and potential cost-of-care improvements.
 
 <p align="center">
   <a href="https://youtu.be/IIScjs8C5IM">
-    <img src="https://img.shields.io/badge/▶%20Watch%20Full%20Presentation-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch full project presentation">
+    <img src="https://img.youtube.com/vi/IIScjs8C5IM/hqdefault.jpg" alt="Watch the Full Graduate Research Presentation" width="480">
   </a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/IIScjs8C5IM">
+    <strong>▶ Watch the Full Project Presentation on YouTube</strong>
+  </a>
+</p>
+
+<p align="center">
+  <em>Michigan Technological University | SAT5131 | Graduate Research | 2026</em>
 </p>
 
 ---
